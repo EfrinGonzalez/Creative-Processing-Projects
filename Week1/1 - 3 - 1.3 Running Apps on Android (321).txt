@@ -1,0 +1,87 @@
+
+
+[SOUND]. 
+[MUSIC]. 
+Hello. 
+I'm going to tell you how to run your 
+processing sketches on an Android device. 
+I'm going to assume that you've already 
+installed the Android SDK, which is a set 
+of tools that you can download for free 
+for Windows, Mac, and Linux which allows 
+you to compile and, and build 
+applications for Android devices. 
+So, processing the PD, which is the 
+development environment for processing, 
+which you've already installed, we an 
+talk to the Android SDK. 
+So that your processing sketches can be 
+converted into applications that will run 
+on Android hardware. 
+We recommend that f you're if you're 
+developing for android that you don't use 
+the emulator. 
+The emulator doesn't run, run the, the 
+advanced graphics that we're going to be 
+doing fast enough. 
+so it's better if you get yourself an 
+android device. 
+Let's write a simple processing sketch to 
+demonstrate how you can easily run your 
+sketches on an Android device. 
+So, first of all, I'm going to plug my 
+Android device in with a USB cable. 
+[SOUND] Now I need to enable the 
+Developer mode. 
+Okay. 
+The Developer mode is enabled, and I 
+want, I want to make sure that USB 
+Debugging is on, because, otherwise, 
+processing won't be able to talk to the 
+device while it's running a sketch. 
+So you won't be able to debug. 
+So make sure USB Debugging is on. 
+So here, I've got a really simple 
+processing sketch, which simply colors 
+the background in black. 
+And then draws a rectangle wherever the 
+mouse is. 
+Now on an Android device, of course yeah, 
+there is no mouse. 
+There's just a finger tap on the screen, 
+so mouseX and mouseY will be wherever you 
+just tapped on the screen. 
+Let's just have a look up here. 
+Now you can see up here that I need to 
+select Android mode, so these are the 
+different modes which processing connects 
+port to. 
+So there's Android. 
+Now I can hit Play and it will build my 
+Android application and install it on to 
+the device ready for running. 
+So, let's hit Play. 
+You'll see quite a lot of output when 
+you're building for Android because it's 
+slightly more complicated process than 
+the other deployment methods like 
+JavaScript and Java. 
+So it's, it'll do some work. 
+And eventually, it will launch the app on 
+the phone. 
+So you can see now, I've got a square 
+which is following my finger around on 
+the device. 
+You can see that's quite a simple 
+process. 
+But you might have a little bit of 
+trouble setting up the Android SDK in the 
+first place. 
+And there's a lot more information 
+available on, on the website about that. 
+Also on the processing Wiki where they 
+describe in detail exactly what you need 
+to do to get it running on a different 
+platform. 
+[MUSIC]. 
+

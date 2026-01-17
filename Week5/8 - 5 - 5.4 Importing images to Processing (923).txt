@@ -1,0 +1,249 @@
+
+[SOUND]. 
+Okay, so you've set up your web server. 
+And now, you're ready to see if you can, 
+use that technology to capture a photo 
+from the camera on the mobile device. 
+And import that into processing, so you 
+can display it. 
+And what's really exciting about that is. 
+You're, the person can then capture their 
+own pictures and import them into our 
+image filtering application. 
+following that, we're going to show how 
+to then upload from the image filtering 
+application onto Facebook. 
+so let's just deal with the first step 
+first, which is getting an, an image in. 
+What I have here is a basic processing 
+app, which just displays an image. 
+And it has a couple of buttons on it, 
+which, when you trigger them, by 
+clicking, they will trigger these two 
+functions. 
+So, let's just run this app and just see 
+what it does, first of all. 
+Here's the app, and if I hit the button 
+you can see the console has appeared, 
+oops sorry. 
+You can see, if I, if I hit the button 
+you can see the console has appeared. 
+And depending on which button I press a 
+different message appears, so if I press 
+the File button it says hold for camera. 
+If I press the Facebook button it says 
+push to FB. 
+Great. 
+So, that's great but what we really, what 
+we actually want to do, is when they 
+press the File button, we want it to fire 
+up the camera on the mobile device so 
+they can can capture an image or upload 
+an existing one. 
+And then we want that to show, to display 
+inside processing. 
+So, what do we need to do to do that? 
+Step 1. 
+Step 1 is we export the app. 
+The processing sketch I should say into a 
+photo like this ,so when we hit Expo, it 
+pops out a window and shows what an expo 
+to be. 
+And we are going to place that into ht 
+docx folder we located earlier, okay. 
+So, the ht docx floder will be where you 
+put your test.php file, which is how you 
+tested your web server. 
+So, this folder is where the web server 
+if you like sits and it serves up files, 
+files from there. 
+So, I'm going to create a new file called 
+insta2, because I've already tried doing 
+this once and I've got insta already. 
+So, I'm going to call it insta2, and I 
+paste my files in there. 
+So, I've pasted my files into insta2. 
+Now, I've got to make some edits. 
+First of all, I need one of the files 
+that's provided with the pack for this 
+lesson. 
+So, I need insta.js. 
+This provides some additional 
+functionality, which allows processing to 
+access the camera. 
+So, we place that in that. 
+Next, I need to load up this index file 
+in the text editor, so I am using text 
+wrangler. 
+some people out there might like to use 
+other text editors such as e-max but 
+anyone would do. 
+So, here we go. 
+This is, so this is the index file that 
+processing generates when you export 
+your, your processing sketch. 
+So, we need to add some stuff to this. 
+I've already written it out there, so I 
+go back and so I paste that in. 
+Let's just have a look at that and I get 
+rid of that body tag. 
+Lets look at what we got there, so we got 
+there body on load setup file listener. 
+That calls a function in insta js you can 
+go and look at that code if you like yes 
+its, its, its in insta js but don't worry 
+basically allows us to trigger something 
+when the user, when the user selects foul 
+from the camera. 
+Then I actually import the script itself 
+and finally I add a file upload field. 
+So, lets save that and then see if we can 
+view this, this page on both the mobile 
+device on desktop. 
+So, we will start with the desktop. 
+Now, so we started off here, this is the, 
+the web service folder. 
+Now, remember we had the end of this URL 
+before text.php, so now we are working on 
+insta2. 
+So, we go into insta2, and there it is, 
+there's my sketch running. 
+And so that's all okay, that's there. 
+But what I want to do now is who cut that 
+button. 
+So, remember that button before all it 
+did was print out a message. 
+But, what I want it to do now is actually 
+trigger the selecting file process which 
+allows the camera to capture photos and 
+so on. 
+So, I've, I've got to enter the code that 
+responds to that button. 
+and how do I respond to that button. 
+Well, let's just have a little look in 
+insta js. 
+What I need to do, I'm in insta.js, which 
+is the additional functions we just 
+added. 
+Insta.js has a function called 
+selectFile(). 
+SelectFile() will basically trigger the, 
+the, the process of the user having to 
+browse their file system for a file if 
+it's on a desktop machine. 
+Or if, on a mobile device, what's really 
+neat is it actually triggers, if you 
+like, a file service. 
+Now, on Android, it'll trigger all of the 
+possible things that can provide files. 
+So, on Android, you might have a camera 
+there. 
+You might have other things which can 
+give you files. 
+Whereas, on IOS, it's a little bit more 
+restricted. 
+In that, it'll just allow you to either 
+take a new photo or select an existing 
+photo, and upload that or video. 
+So, for this you can see it's, it's just 
+going to trigger a click function. 
+So, it's basically this function does the 
+same thing as if the user had clicked on 
+that button, which is on the page. 
+Which button am I talking about? 
+I'll show you in a minute. 
+So, selectFile is there. 
+So, what we want to do is when they click 
+the button on the interface file, we want 
+to trigger to select file function. 
+So, to do that, we edit the processing 
+code. 
+Now, I'm going to actually open this in 
+the text editor. 
+You can edit processing sketches in the 
+text editor, it's just text, no problem. 
+and I've got head back in so there's the, 
+the File button so instead of printing a 
+line I'm going to call my select file 
+function, okay? 
+So, let's save that and then back over 
+here, so this is the web server serving 
+up that that file. 
+So, make sure you're editing the right 
+files. 
+Make sure that you're editing the files 
+that are in this instafolder. 
+The Insta2 folder that you've created. 
+Okay. 
+So, you have you've, connected your 
+processing Sketch button to that select 
+file function. 
+So, when they, ca, when they click on 
+that button, you'll call the site file 
+function. 
+So, let's see what that does on my 
+desktop browser, so I'm just going to 
+reload it, a quick way to reload is 
+Ctrl+R or Alt+R. 
+hit the File button, you can see up now 
+we've got a file selector, so I've got a 
+bunch of files in here these are just 
+icons so I can just upload them. 
+And you'll see it then appears in the in 
+the editor window there. 
+So, it's actually. 
+One, once I select that file, the 
+JavaScript magic, which you can go and 
+read all the codes there. 
+You can figure out how it works yourself. 
+It basically captures the data from that 
+file from that file selection and passes 
+it over to processing. 
+Now, let's just test that on the mobile 
+device because that's when it gets 
+interesting. 
+Because, on a mobile device, as I said 
+earlier. 
+You can actually connect, straight to the 
+camera and capture a file from there. 
+So, let's just try that. 
+So, we need to make sure we've got the 
+same address in the mobile device as we 
+have there. 
+So, it's, in this case, the IP address 
+and then insta2 forward slash. 
+So, it loads up the default image. 
+That's a dog whose name is Synthesizer. 
+I'm going to press the File button there. 
+You can see. 
+That it's popped up this, this little 
+dialogue. 
+So, I've got take photo or video. 
+Or choose existing. 
+Now, I'm going to take a new photo. 
+So, I'll do, take video. 
+And you see it goes straight into the 
+camera. 
+now, let's flip to the front camera, so 
+you can see me, looking really glamorous. 
+And, 
+[SOUND]. 
+It's pretty terrible, but that's okay. 
+I just do save. 
+And then you see that's gone straight 
+into processing. 
+So, that might not seem like much. 
+But what's happened there is it's taken a 
+picture from the camera. 
+And it's passed it straight into 
+processing. 
+And processing is now. 
+But once it's in processing, it's just a 
+p image, right? 
+So, you know that with p images, you can 
+apply all these filters. 
+And what we're going to see later is how 
+you can now hook that up so that you can 
+apply filters and so on to it. 
+[MUSIC]. 
+

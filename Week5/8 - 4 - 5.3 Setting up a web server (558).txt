@@ -1,0 +1,142 @@
+
+[SOUND]. 
+Hi there, I'm now going to explain two 
+procedures, the first procedure will 
+allow you to capture a file from the 
+users camera on their mobile device and 
+import that into processing. 
+Now, this is obviously a beneficial thing 
+to do because if, if you're working with 
+an image editing app, the first thing 
+people want to do is edit an image of 
+their face or their friends face or in, 
+in the example here, their dog's face. 
+so we, we're going to see how you can 
+launch the, the camera app within the 
+phone from processing and then grab the 
+pictures that they take and then be able 
+to manipulate that. 
+that's procedure one, and that's the, the 
+top of the slide here you can see the 
+camera goes into JavaScript and then 
+through it to processing. 
+Alright, the second procedure is how to 
+get from processing, so once you've 
+edited this image and, and, and applied a 
+bunch of filters that make it a really 
+exciting image. 
+How do you get that and share it with 
+your friends? 
+So, what we've, we've chosen to do here 
+is, is show how to integrate with 
+Facebook. 
+So, you can see the, the procedure below. 
+We go from processing through JavaScript 
+and upload the image to a web server 
+running PHP. 
+And then the web server pushes it and 
+makes it possible to push it onto 
+Facebook. 
+So, it's kind of a complicated procedure, 
+but overall what happens is we can 
+basically grab from the camera, we can 
+filter then we can push them to Facebook 
+into someones photo stream. 
+Now I'm going to show you the real basics 
+of this procedure, just really getting 
+that data where it needs to be. 
+You can, you can investigate the Facebook 
+APIs and look at more into that to figure 
+out how to then do more with that content 
+once you've published it onto Facebook. 
+We're just going to give the low level 
+stuff to get that, that image up on to 
+Facebook. 
+Okay, in order to do this, you'll notice 
+that there's a PHP step. 
+Now, PHP is a web programming language, 
+it's very commonly used many, many well 
+known software is software packages are 
+written in PHP, for example WordPress. 
+And as I understand it, Facebook was 
+originally written in PHP as well. 
+so, what we can do with PHP is we can 
+execute scripts which run on a, on a web 
+server. 
+Now, this is important because when, when 
+we're publishing stuff onto Facebook 
+sometimes it needs to, it needs to go via 
+a web server and we'll see why in, in a 
+minute. 
+now it's pretty easy to install a web 
+server on your local machine for testing, 
+and I've just placed three examples of, 
+of packages you can install that are free 
+to download which allow you to do that. 
+So, we've got XAMPP, WAMP and MAMP. 
+and these, these operate with the, the 
+Apache and PHP combination. 
+They have other, servers in there as well 
+but you don't need to worry about those 
+for this exercise. 
+So, what I want you to do now is go off 
+and find XAMPP, WAMP or MAMP and install 
+it onto your machine. 
+So, I have MAMP installed on my machine 
+which gives me Apache, PHP, MySQL and 
+some other stuff on my Mac. 
+You can see it's up and running, we'v'e 
+got two green lights here. 
+And typically these, these servers that 
+will come with the Control panel like 
+this. 
+And when you launch the Control panel, it 
+will probably have a button that allows 
+you to view your running web server. 
+So, if I hit the Open start page in my 
+case, you can see this has given me a 
+whole bunch of information about my web 
+server. 
+Now, if I want to run my own pages on 
+this [INAUDIBLE] PHP scripts I, I can go 
+into the folder which represents the 
+files for the web server. 
+Which in my case is here, it's in my 
+applications MAMP ht docs. 
+And what I'm going to do is I'm going to 
+create a file in this folder, which 
+allows me to test, my web server. 
+So, I write this code in test., oops, 
+Phpinfo. 
+So, what this is is a PHP script and it's 
+basically calling a built in function to 
+PHP which just prints out some 
+information about the PHP system. 
+Now, just a note, obviously we don't have 
+enough time in this course to, to cover 
+the details of how to code in PHP, how to 
+make web applications, and so on. 
+So, we're just going to give you the code 
+that you need and give you the basic idea 
+of how that's working. 
+this is not really a web development 
+course. 
+We're focused on the creative aspects. 
+So, I've written my test.php script I'm 
+now going to save it into the folder. 
+The, the, for the web server. 
+Test.php. 
+And now I can go back here, and you see 
+I've got local host. 
+That says that's the server running on my 
+local machine. 
+And I just take off all of it, all of it 
+after that number, put a slash on the 
+end, put test.php [NOISE], and I should 
+get this page. 
+If you see a page like this, it means 
+your web server is up and running and, 
+and you're ready to, to do the first 
+phase of capturing an image and importing 
+it into processing. 
+

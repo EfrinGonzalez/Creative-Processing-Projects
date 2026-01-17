@@ -1,0 +1,67 @@
+
+[BLANK AUDIO]. 
+[SOUND]. 
+Hi and welcome to week five of Creative 
+Programming for Digital Media and Mobile 
+Apps. 
+I'm Mick, and this is Marco and Matt. 
+And this week we're doing something which 
+is, again, another step up in complexity. 
+Last week, we did physics-based gaming. 
+This week, we're doing social media 
+integration, and we're going to also do 
+some image processing. 
+We're going to make our own variant of a 
+very, very popular and very valuable 
+iPhone application which we call 
+Instaspam. 
+And what this does is it allows you to 
+take lots of photographs and upload them 
+to Facebook. 
+In order to get this to work there's lots 
+of quite nasty hacking. 
+And Maggie King has been hard at work 
+making a nice library which you can use 
+which not only allows you to access 
+mobile phone cameras using any system on 
+any mobile browser which is quite a feat 
+in itself. 
+He's also managed to create a nice hack 
+where you can access the Facebook API and 
+upload information, specifically images 
+to your Facebook pages using an app. 
+from within processing so there's a lot 
+of stuff going on there, and at the same 
+time we've got marker. 
+Marco's going to be taking you through 
+the basics, the basics of GUI 
+programming, so we have a graphic user 
+interface which is a library that Marco's 
+written specifically for this, again. 
+Which is very simple to use, which allows 
+us to do various things with buttons in 
+our application to allow certain things 
+to happen by pressing. 
+so we can, for example, press the button 
+and add an overlay or an effect. 
+He's also going to show you how to make 
+very, very simple effects happen just 
+using really, really simple tricks. 
+the kind of stuff which you think might 
+be very very difficult but it's actually 
+very easy to do. 
+And then we'll show you the final app and 
+give you an example of it working. 
+It's going to be pretty code heavy, and 
+there's going to be quite a lot of 
+messing about, kind of trying to get PHP 
+and Javascript to interact, but it's well 
+worth it. 
+And these are the kind of unique skills 
+that I think you need to learn. 
+So we're going to start off with Matt, 
+he's going to talk us he's going to talk 
+us through the hell of PHP and JavaScript 
+integration. 
+[MUSIC] 
+

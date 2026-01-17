@@ -1,0 +1,299 @@
+
+[SOUND]. 
+So the other element we need for this 
+week's exercise is a user interface to 
+control our image effects, and we're 
+going to first work with a little user 
+interface I wrote and it's really quite 
+simple but has all the functionality we 
+need in this case. 
+And we're going to, this week we're just 
+going to use buttons and we're going to 
+select from different effects. 
+And next week we're going to look into 
+some other features of it. 
+So, first off let me show you an example 
+of, of what it looks like in its very 
+vanilla effect. 
+which is this, we've got a very simple 
+button that we can click and it has an 
+effect on a click button. 
+the screen gets red. 
+So how do we how does this work? 
+Well the first we need to have, a 
+variable for the button, button B, and 
+create that button. 
+How we do that is we use call Button B 
+equals new Button. 
+Very much like we're creating bodies of 
+the physics world last week. 
+And then we give that button a name so 
+that we know what's printed on the 
+button, a position where it's going to be 
+drawn on screen, and the width and height 
+just like we would a coin rect command. 
+I've shown you a button that just 
+displays some text. 
+But most of the time you want to 
+something a bit more in sting that just 
+having a text button and in that case you 
+would want to use an image of your 
+button, and we can use the b.set image 
+command, which is an image for the 
+button. 
+In fact, you can even have two images, 
+one for the active and inactive. 
+So you can change the image once you're 
+prep, you've pressed the button but for 
+now we're just going to work with a 
+single image. 
+And what that, what you need to pass in 
+there is just a p image, as you're used 
+to working with images as we've seen 
+before. 
+Then, the other things you need to do 
+with the button are to draw the button. 
+And we just do this in the draw buff, 
+method by calling button.draw. 
+sorry, we do this in the draw function by 
+calling button.display. 
+And then the most important thing we need 
+to from the button is to know when it's 
+pressed, so that we can respond in some 
+way to the button press. 
+And this is what I'm doing here. 
+We're doing it in the mouse released 
+function. 
+That's probably the most useful. 
+You want it to respond when you pick the 
+button the mouse up. 
+Though we can see next week that there's 
+other, we can also have an equivalent 
+mouse pressed and mouse dragged. 
+There's no real point in dragging your 
+mouse over button, it doesn't really do 
+anything, but we'll see you next week 
+when it comes sliders and that's a useful 
+thing to do. 
+So if we call from mouse released in our 
+main processing program, we call 
+button.mouseReleased Which has the same 
+effect. 
+It will check whether the button has been 
+pressed and it returns a Boolean value so 
+we can put it inside an if statement like 
+this. 
+We can do, if button of mouse released, 
+do something, and we do whatever we want 
+to do in response to a, to a button 
+click. 
+In this case, I'm, I'm setting the tint 
+color. 
+of that image, that we can do anything. 
+so let's go back and look into a bit more 
+detail of that example. 
+So, here it is, this is what I've shown 
+you. 
+I've shown you the, you, we need to 
+create the variable for the button. 
+We create the button, itself, using new 
+button with. 
+The name, position, height and width, 
+width and height. 
+So we, and then we draw the button. 
+And the important thing down here is that 
+we mousePressed I'm using mousePressed 
+here in further examples you need to use 
+mouseReleased. 
+If mousePressed, then we do something. 
+In this case we're setting the value of 
+this variable BGcolor, which is a color 
+value that we're going to use to draw the 
+background of the screen. 
+So when you press the mouse, the color of 
+the background of the screen will change, 
+which you see now. 
+sometimes you will want to have multiple 
+buttons to select one out of a bunch of 
+options. 
+We're going to see this with a image 
+processings example later. 
+We're going to want to select from one of 
+seven different tints and from one of 
+several different overlays. 
+And that means we want to group a bunch 
+of buttons together. 
+And just have it so that when you select 
+one all the others get deselected. 
+That's what we call a radio button, and 
+it just works exactly the same way as a 
+button. 
+You create a variable, create it, instead 
+of a name you pass in the number of 
+buttons you want. 
+But then you put the position of the 
+first button and the size. 
+This is the size of each individual 
+button. 
+So it's not the size of the whole row, 
+just the size of each individual button. 
+So the full width of the set of radio 
+buttons is going to be the width of each 
+button times the number of buttons. 
+And you, again, you can set the image for 
+each button. 
+In this case because you've got several 
+buttons, you need to pass in the number 
+of the buttons. 
+So, I'm going to pass in number I. 
+So, if I pass in flee, that's going to 
+change, I'm going to change button number 
+3. 
+It starts at zero just like always. 
+So three would actually be the fourth 
+button. 
+So here's an example of using radio 
+buttons, only slightly more complicated 
+than the original button example. 
+We create the radio buttons' variables, 
+we create the radio buttons themselves. 
+here I'm doing something I didn't show 
+you in the, in the text. 
+I'm, instead of using images for the 
+radio button I'm using names. 
+I'm creating an array of strings, an 
+array of names. 
+Call the buttons 1, 2, 3, and I'm setting 
+the number of buttons to be the length of 
+that array. 
+And I'm calling set names to set all of 
+the names of each of the individual 
+buttons to 1, 2, 3. 
+And I can then call display in here, and 
+mouse released. 
+just a small note, for, for ordinary 
+buttons you can call either mouse pressed 
+or mouse released. 
+For radio buttons for various reasons 
+only mouse released will work. 
+The reason is you only want to make sure 
+you're clicking on it once between mouse 
+released and and mouse pressed, so every 
+time you click the button, it needs to 
+trigger once, otherwise you're going to 
+select and deselect the button at the 
+same time. 
+so let's see what that does. 
+So we got a bunch of buttons down here. 
+And again they're setting the the color 
+of the screen, but you notice here we're 
+not doing an if statement anymore. 
+The reason is that for a set of radio 
+buttons it's not just enough whether 
+they've been clicked, you need to know 
+which one has been clicked, and so this 
+is how we find that out. 
+We use the get the get function on the 
+radio buttons, so the radio button dot 
+get will give you 0 if selected on a 0, 1 
+if selected one is 1. 
+And two if the selected one is two. 
+So we're telling here with these 
+comparisons which radio button has been 
+selected and with setting different 
+colors. 
+Okay, there we go. 
+So, this is starting to look a little bit 
+like the kind of user interfaces you get 
+in the typical mobile phone app where 
+you'd have a little menu on the bottom 
+and you can select things. 
+But the really nice things about a lot of 
+mobile phones apps is that you can make 
+those menus disappear, appear and 
+disappear, so that when you're just 
+working with an image you don't have to 
+see all these menus, but you can make 
+them appear when you need them to appear 
+and that saves a lot of screen space. 
+So let's have a look at how to do that. 
+Well how it works is we start off with a 
+boolean variable, which here we coin 
+showgui. 
+That Boolean variable is true when we're 
+showing the user interface. 
+And the way we do that is we just use an 
+if statement in draw and we only call 
+button.display or whatever user 
+interface.display when show gui is true, 
+so if show gui is true. 
+So basically that, when that basically 
+allows us to show and hide the GUI 
+whenever we want. 
+Just by setting, we can show it just by 
+setting show GUI to be 2, and hide it by 
+setting show GUI to be false. 
+But when do we actually do that? 
+Well, in most applications we, we do that 
+when we tap the, the screen. 
+So, we can call this in mouse released. 
+I'm going to go through, this is slightly 
+complicated code, I'm going to go through 
+it in detail because we have a number of 
+if statements here because we want to do 
+different things in different contexts. 
+So if we tap on the screen we first need 
+to know whether the GUI is showing or it 
+isn't showing. 
+If it is showing, then there's still two 
+things we need to know. 
+We need to know whether we're actually 
+tapping in the area where the buttons 
+are, or not. 
+If we're tapping in the area where the 
+buttons are and I'm checking they're 
+spaced on the mouse Y position. 
+So, if the mouse Y is in the area that 
+the bottom of the screen where the 
+buttons are. 
+Then we want to trigger the button, so we 
+want to call button dot mouse released, 
+and we don't want to hide the GUI buttons 
+we want to interact with them. 
+But if we're tapping in the middle of the 
+screen then then we want to turn the 
+buttons off and do show GUI equals false. 
+If if the GUI wasn't showing in the first 
+place, well, we've tapped on the screen 
+and we wanted the GUI to show, so we just 
+set show GUI to be true. 
+let's see an example of that. 
+That one. 
+So here's an example of using show GUI. 
+It's exactly the same example, except 
+I've now got this Boolean variable. 
+I'm using an if statement to check for to 
+control whether I'm drawing or not. 
+And I've got this slightly complicated 
+code inside my mouse release, which I 
+just showed you. 
+And here we go, when I open up the 
+screen, we can't see any buttons that I 
+need to tap on it, and in this case, 
+click on it it, because it's a desktop. 
+And I can interact and I can click in the 
+middle of the screen, and the GUI goes 
+away, and I'm just interacting with the 
+full screen again. 
+Okay, so I've just shown you how to 
+manipulate images, and how to create user 
+interfaces. 
+And, Matthew's now going to show you how 
+to grab images from your friend's camera, 
+and then once we manipulated them, post 
+them to Facebook. 
+And at the end, Mick's going to show you 
+how to put all these things together into 
+a photo manipulation album. 
+[MUSIC]. 
+

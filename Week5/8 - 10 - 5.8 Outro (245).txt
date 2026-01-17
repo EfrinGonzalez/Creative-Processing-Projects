@@ -1,0 +1,93 @@
+
+[SOUND]. 
+So that's the end of Week Five, 
+Instaspam. 
+I haven't really been able to test the 
+application because I don't have a 
+Facebook profile. 
+And I think that's one of the big 
+drawbacks of this week, you have to have 
+one. 
+but also integrating with Facebook work 
+is quite tricky, isn't it, Len? 
+ >> Yes, it's quite hard work but you 
+know, once you're in the web world, we're 
+used to dealing with loads of different 
+files and different languages and getting 
+this API to talk to that API. 
+That's the bread and butter of a web 
+developer, right? 
+ >> And it's funny how often the hardest 
+thing about programming isn't the 
+conceptually difficult stuff, it's 
+getting stuff to work together, and 
+that's often one of the biggest 
+challenges that I find and my students 
+find. 
+ >> For sure yeah. 
+But what, what's important to remember 
+with what we've been trying to do is 
+we're, we're trying to get these apps to 
+be more personal, so the user feels much 
+more engaged with it, because there's a 
+picture of them on the screen. 
+If you've got a picture of yourself on 
+the screen then you're going to have more 
+fun straight away. 
+ >> [LAUGH] and. 
+ >> You're the only one that likes 
+looking at themselves [LAUGH]. 
+ >> Of course. 
+that's what mirrors are for. 
+[CROSSTALK]. 
+So, so, you know building on that, then 
+once you've got the individual level 
+sorted you've got the, you've got the 
+group as well so you can push out to your 
+friends on Facebook. 
+So that's, that's why things like in, 
+Instagram, and, and so on are so 
+successful because they have that 
+individual engagement, and then the group 
+engagement to back it up. 
+ >> The graphics thing was quite good 
+today as well, the easy use of filters, 
+because often filters can be very tricky. 
+And we didn't really go into too much 
+detail about image convolution, image 
+filtering. 
+Instead we went down a slightly simple 
+route, didn't we? 
+ >> Yeah, but it's a couple of really 
+powerful techniques that can really 
+enhance images and make them look a lot 
+better with. 
+Actually quite minimal programming 
+efforts, but a lot of thought needs to be 
+put into the tints and filters that you 
+actually use. 
+ >> We sort of bummed our tints and 
+filters together, or the filters, that 
+they weren't, you know, particularly 
+stylishly made. 
+You can get really stylish ones and use 
+those, those are okay. 
+But you can do much better ones than 
+that. 
+But yeah, basically, use it as a jumping 
+off point, do some more stuff. 
+Next week we're doing music applications, 
+and that should be a lot of fun. 
+But as always our students who are 
+manning the forums, don't give em a hard 
+time. 
+They're a gentle bunch. 
+Very creative, you know, witty, you know, 
+technically very challenge, very 
+challenged? 
+No, not challenged at all. 
+Anyway, next week, music, we'll see you 
+then. 
+Cheers. 
+[MUSIC] 
+

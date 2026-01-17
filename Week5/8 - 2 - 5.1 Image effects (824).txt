@@ -1,0 +1,199 @@
+
+[BLANK AUDIO]. 
+[SOUND]. 
+So this week, we're going to work in a 
+bit more detail with images. 
+a couple of weeks ago I showed you how to 
+display images in processing, and to fit 
+them into photo animations, to position 
+them nicely, but we didn't do anything to 
+images themselves. 
+we just kept it as it was. 
+This week we're going to look at the very 
+basics of how to manipulate images. 
+This to create new effects. 
+So, what is an image? 
+an image, just like placing windows in 
+greater pixels. 
+Each individual pixels consists of a 
+color, a red, green, blue value. 
+These are just numbers, so we can easily 
+just manipulate those numbers to any kind 
+of mathematical function. 
+And I'm going to give you a couple of 
+manipulations we might want to do this 
+week that run quite efficiently on a 
+mobile platform. 
+The one slight problem with doing image 
+manipulations, because you've got a lot 
+of data, images are large, it come, some, 
+can sometimes be quite slow running on a 
+mobile device. 
+So, each pixel is an RGB color. 
+And we can manipulate the appearance of 
+an image by stepping through each pixel 
+at a time and each time we get to a new 
+pixel we perform some mathematical 
+calculation on that pixel changing the 
+RGB values to new values based on some 
+function of their position or just simply 
+a constant. 
+So I'm going to show you a very simple 
+example of this manipulation, what we 
+call a filter, and that's the tint 
+filter. 
+And what that means is that we're going 
+to take each individual pixel, and apply 
+the second RGB value to it. 
+So that the the color of that pixel gets 
+closer to the new RGB value. 
+For example, I can apply red tint to my 
+image and every single pixel will become 
+more red. 
+I'm going to show you an example of what 
+this looks like. 
+The internet loves cute animals, so 
+here's a cute dog. 
+That's a normal, that's how the image was 
+taken, straight from the camera. 
+And if we apply tint to it, we can still 
+maintain the overall appearance of the 
+image. 
+The values in values and pixels are all 
+there, but in this case the image is a 
+bit redder and a bit yellower to produce 
+what looks a little bit like an ouster 
+off graphic sepia effect. 
+To get a full sepia effect we'd actually 
+need to make all the pixels black and 
+white before applying the tint. 
+Okay. 
+So here is what a tint looks like in 
+practice. 
+This is a very simple example sketch. 
+if I take the tint out we, we've got an 
+image variable. 
+We're loading in image, setting the size 
+of the window to the same size of the 
+image, and displaying the image. 
+That's exactly what we did in week two. 
+And there we go, there's our dog. 
+Now if you apply the tints. 
+we if tint, well it's a little bit like 
+the transforms that I talked about a 
+couple of weeks ago. 
+That once you do a tint, that applies to 
+everything that happens to every image 
+you're going to get drawn until you apply 
+new tint or use the no tint commands to 
+remove all tint. 
+So it's like transforms or it's like the 
+Fill command, it just applies to 
+everything that happens after it. 
+So if you apply tint, we get a different 
+color. 
+And we can change the values of the 
+tints, so we can make it a blue tint 
+instead, and we get a blue image. 
+sometimes, you want to apply tint that 
+does nothing and that's the 255, 255, 
+255, white tint. 
+The reason you might want to apply tint 
+that does nothing is you might to always 
+be applying a tint but some you know, 
+because that's the way you're code works 
+but sometimes you don't want it to have 
+any effect. 
+So that's a tint. 
+Let's look at another example of a 
+manipulation we can do. 
+So here's our dog again. 
+This time we're going to do, create a 
+more complex effect, and a nice way of 
+creating a more complex effect by 
+combining two images. 
+And we take our base image, our dog, and 
+put another image on top of that image. 
+Now, this image is designed, it's kind of 
+got a swirly effect and it's 
+the key thing about this image is that it 
+is partially see through, and I'll come 
+to that in a minute. 
+So that we can apply the second image on 
+top of the dog and it will produce this 
+kind of effect where, where there's 
+something in the, in the second image, it 
+will appear in front of the dog and it 
+will be transparent see through, but 
+where in the black patch is the orig-, is 
+the second image the dog will be 
+completely visible as in the original. 
+So how does this work? 
+Well, we come back to a topic I covered 
+in the first week, which is is alpha. 
+I think I call it transparency it's 
+actually measured opacity which is the 
+opposite of transparency. 
+So it's a, an extra color value. 
+So we've got the red, green and blue and 
+we can supply to any color value an extra 
+value alpha. 
+What alpha means is that is that, is how 
+transparent a particular pixel is, and 
+it's the opposite of transparency. 
+So 0 alpha means 100% transparent, and 
+255 alpha means not transparent at all. 
+So let's see how that works. 
+So first off, we can start with the pixel 
+with 0 alpha, right in the middle of this 
+overlay. 
+And the resulting image is entirely based 
+on the original dog image. 
+So it's just the original pixel from the 
+original dog image. 
+If we pick a pixel with 255 alpha in one 
+of these sort of, full on colored patches 
+in the overlay, then the resulting in it, 
+the resulting point will be completely 
+coming from the overlay and not at all 
+coming from the doggy. 
+and we can pick a part in between which 
+has a value between 0 and 255, say 100 
+and that will produce a pixel which is 
+the two colors blended together. 
+So in a sense, it's very similar to the 
+tint but on an individual pixel level, so 
+that you're taking the pixel from the 
+original dog image and tinting it with a 
+pixel value from the overlay. 
+So in some ways you can think of an 
+overlay as a bit like a tint. 
+A tint plus the entire image in exactly 
+the same color. 
+An overlay applies different levels of of 
+tinting at different points, but the 
+important thing about the overlay is that 
+it has to have transparent elements. 
+It's gotta have it's got to be partially 
+transparent image. 
+And we've seen transparent images before 
+when we did, say the angry droids 
+example, where we had the, our droid was 
+trans, was square, rectangular image file 
+that, anything that wasn't actually part 
+of the droid's body was transparent, so 
+you actually didn't see it to the end. 
+In that case, it was really extreme 
+transparency. 
+It was either completely opaque or 
+completely transparent. 
+In the case of a overlay we want images 
+where we can have images which are 
+partially transparent and let some of the 
+original image free while keeping while 
+putting some kind of effect on top. 
+And overlay's an amazingly powerful 
+effect, you can do really lots of 
+different things just depending on how 
+you can stretch the overlayage. 
+
