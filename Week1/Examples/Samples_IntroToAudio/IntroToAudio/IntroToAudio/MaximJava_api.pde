@@ -512,10 +512,10 @@ public class AudioThread extends Thread
 	// dealing with things not working as expected
 	try {
 	    sourceDataLine = (SourceDataLine) AudioSystem.getLine(dataLineInfo);
-	    sourceDataLine.open(audioFormat, bOutput.length);
+	    AudioOutput.openLine(sourceDataLine, audioFormat, bOutput.length);
 	    sourceDataLine.start();
 	    running = true;
-	} catch (LineUnavailableException lue) {
+	} catch (LineUnavailableException | IllegalArgumentException lue) {
 	    // it went wrong!
 	    lue.printStackTrace(System.err);
 	    System.out.println("Could not initialise audio. check above stack trace for more info");
@@ -536,7 +536,6 @@ public class AudioThread extends Thread
 
     // overidden from Thread
     public void run() {
-	running = true;
 	while (running) {
 	    //System.out.println("AudioThread : ags  "+audioGens.size());
 	    for (int i=0;i<bufferS.length;i++) {
