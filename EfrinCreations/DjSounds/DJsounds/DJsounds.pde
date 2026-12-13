@@ -18,7 +18,7 @@ void setup() {
   maxi = new Maxim(this);
   
   player1 = maxi.loadFile("ping.wav");
-  player2 = maxi.loadFile("punch.wav");
+  player2 = maxi.loadFile("Punch.wav");
   player3 = maxi.loadFile("pispis.wav");
   player4 = maxi.loadFile("yeah.wav");
   

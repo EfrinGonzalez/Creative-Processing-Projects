@@ -25,7 +25,7 @@ void setup()
    sup = new Slider("up", 20, 0, 100, 450, 150, 20, 100, UPWARDS);
    sdown = new Slider("down", 100, 0, 100, 500, 150, 20, 100, DOWNWARDS);
    
-   s.setInactiveColour(color(120, 80, 80));
+   s.setInactiveColor(color(120, 80, 80));
    String [] sliderNames = {"red", "green", "blue", "conker"};
    // name,s min, max, pos.x, pos.y, width, height
    ms = new MultiSlider(sliderNames.length, 0, 255, 100, 300, 200, 10, HORIZONTAL);
@@ -35,14 +35,14 @@ void setup()
    //  sliderNamesVert[i] = "";
    msvert = new MultiSlider(20, 0, 255, 400, 300, 10, 100, UPWARDS);
    String [] radioNames = {"one", "two", "three"};
-   r = new RadioButtons(radioNames, 100, 400, 50, 30, HORIZONTAL);
+   r = new RadioButtons(radioNames.length, 100, 400, 50, 30, HORIZONTAL);
    
-   PImage [] inactiveButtons = {ButtonInactive, ButtonInactive, ButtonInactive};
-   PImage [] activeButtons = {ButtonActive, ButtonActive, ButtonActive};
-   r.setInactiveImages(inactiveButtons);
-   r.setActiveImages(activeButtons);
+   r.setNames(radioNames);
+   r.setAllInactiveImages(ButtonInactive);
+   r.setAllActiveImages(ButtonActive);
    
-   r2 = new RadioButtons(radioNames, 10, 350, 50, 30, VERTICAL);
+   r2 = new RadioButtons(radioNames.length, 10, 350, 50, 30, VERTICAL);
+   r2.setNames(radioNames);
 }
 
 void draw()

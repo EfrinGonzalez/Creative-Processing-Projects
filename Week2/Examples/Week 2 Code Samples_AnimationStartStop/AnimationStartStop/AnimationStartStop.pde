@@ -18,8 +18,8 @@ boolean playing = false;
 
 void setup()
 {
+  size(420, 280);
     images = loadImages("Animation_data/movie", ".jpg", 134);
-    size(images[0].width, images[0].height);
 }
 
 void draw()

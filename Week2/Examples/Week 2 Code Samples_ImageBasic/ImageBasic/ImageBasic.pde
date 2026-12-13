@@ -9,11 +9,9 @@ PImage img;
 
 void setup()
 {
+  size(420, 280);
   // load the image  from file
   img = loadImage("movie44.jpg");
-  // set the size of the screen to be 
-  // the same as the image
-  size(img.width, img.height);
 }
 
 void draw()

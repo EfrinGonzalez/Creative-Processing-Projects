@@ -13,6 +13,7 @@ int currentPosition = 0;
 
 void setup()
 {
+  size(420, 280);
     // load the images
     // They need to be named the form:
     // Animation_data/movieX.jpg
@@ -22,9 +23,6 @@ void setup()
     // the second is the file extension
     // the third is the number of the last image
     images = loadImages("Animation_data/movie", ".jpg", 134);
-    // set the size of the screen to be 
-    // the same as the image
-    size(images[0].width, images[0].height);
 }
 
 void draw()

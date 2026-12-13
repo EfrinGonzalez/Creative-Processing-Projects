@@ -45,7 +45,7 @@ void setup() {
   track2 = new boolean[numBeats];
   track3 = new boolean[numBeats];
   track4 = new boolean[numBeats];
-  backgroundImage = loadImage("brushedm.jpg");
+  backgroundImage = loadImage("brushedM.jpg");
   frameRate(30);
   
   // test the timing

@@ -11,44 +11,27 @@
 import processing.video.*;
 Movie myMovie;
 
-int currentFrame = -1;
-
-String fileName = null;
+int currentFrame = 0;
 
 void setup() {
   size(420, 280);
-  selectInput("Select a file to process:", "fileSelected");
-  //myMovie = new Movie(this, "/Users/marco/Movies/drawing.mov");
-  noLoop();
+  selectInput("Select a video to process", "fileSelected");
 }
 
 void fileSelected(File selection) {
   if (selection == null) {
-    println("Window was closed or the user hit cancel.");
-  } else {
-    println("User selected " + selection.getAbsolutePath());
-    myMovie = new Movie(this, selection.getAbsolutePath());
-    myMovie.play();
+    exit();
+    return;
   }
+  myMovie = new Movie(this, selection.getAbsolutePath());
+  myMovie.play();
 }
 
 void draw() {
-  if(myMovie != null)
-  {
-    image(myMovie, 0, 0, width, map(myMovie.height, 0, myMovie.width, 0,width));
-    noLoop();
-    currentFrame++;
-  }
+  if (myMovie == null || !myMovie.available()) return;
+  myMovie.read();
+  if (myMovie.width <= 0 || myMovie.height <= 0) return;
+  background(0);
+  image(myMovie, 0, 0, width, width * (float) myMovie.height / myMovie.width);
+  saveFrame("Animation_data/movie" + currentFrame++ + ".jpg");
 }
-
-// Called every time a new frame is available to read
-void movieEvent(Movie m) {
-  m.read();
-  fileName = "movie" + currentFrame + ".jpg";
-  loop();
-//  if (currentFrame >=0) {
-  saveFrame(fileName);
-//  }
-  noLoop();
-}
-

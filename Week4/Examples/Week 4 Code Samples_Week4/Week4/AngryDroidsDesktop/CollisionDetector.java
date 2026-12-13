@@ -52,7 +52,7 @@ class CollisionDetector implements ContactListener
     if (collisionHappened)
     {
       Object [] args = {
-        r.shape1.getBody(), r.shape2.getBody(), new Float(r.normalImpulse)
+        r.shape1.getBody(), r.shape2.getBody(), Float.valueOf(r.normalImpulse)
       };
       collisionMethod.setAccessible(true);
       try {

@@ -101,7 +101,7 @@ void setup()
   waveform.loadWaveTable(wavetable);
   waveform2.loadWaveTable(wavetable);
 
-  bg = loadImage("brushedm.jpg");
+  bg = loadImage("brushedM.jpg");
 
   isPlaying=false;
 }

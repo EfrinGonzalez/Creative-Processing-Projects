@@ -120,7 +120,7 @@ void mouseDragged() {
    
  if (mouseY>height/2) {
   
-   speedAdjust=map(mouseX,0,width,0,2);
+   speedAdjust = constrain(map(mouseX, 0, width, 0, 2), 0, 2);
    
  } 
 }
